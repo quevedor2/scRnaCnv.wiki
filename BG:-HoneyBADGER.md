@@ -4,7 +4,7 @@ HoneyBADGER is a 3-state HMM that operates on both the allele-based (variant) sp
 # Algorithm
 ## Expression-based HMM
 * **Transition Matrix**: three hidden states for deletion, neutral and amplification
-[PICTURE] 
+  * [PICTURE] 
   * t=1x10^-5 by default
 * **Emission probabilities**: Continuous and defined by normal distribution 
   * mean and variance estimated from normalized expression data
@@ -21,7 +21,9 @@ HoneyBADGER is a 3-state HMM that operates on both the allele-based (variant) sp
 
 
 For a candidate region, 
+
 [PICTURE]
+
 let :
   S^k=1 if cell k has a CNV 
   S^k =0 if cell k is copy number neutral. 
