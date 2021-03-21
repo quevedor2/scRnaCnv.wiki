@@ -1,6 +1,10 @@
-Expression-based HMM
-•	Transition Matrix: three hidden states for deletion, neutral and amplification
-o	 
+# Overview
+HoneyBADGER is a 3-state HMM that operates on both the allele-based (variant) space and expression space (Similar to inferCNV)
+
+# Algorithm
+## Expression-based HMM
+ * **Transition Matrix**: three hidden states for deletion, neutral and amplification
+[PICTURE] 
 o	t=1x10^-5 by default
 •	Emission probabilities: Continuous and defined by normal distribution 
 o	mean and variance estimated from normalized expression data
