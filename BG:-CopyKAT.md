@@ -1,5 +1,5 @@
 # Overview
-CONICSmat is a bayesian approach with hierarchical clustering. Segmentation and CNV inference comes from KS-test between adjacent predefined segments rather than an HMM or CBS for discovering new breakpoints
+CopyKAT is a bayesian approach with hierarchical clustering.
 
 # Algorithm
 Combines a Bayesian approach with hierarchical clustering
