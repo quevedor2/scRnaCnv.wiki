@@ -6,8 +6,8 @@ This package intends to integrate and stream together scRNA-seq CNV inference to
 ### Setting up scRNA-CNV 
 The scRNA-CNV R package can be installed using: 
 ```
-devtools::install_github("quevedor2/WadingPool", ref='master') # Latest stable build
-devtools::install_github("quevedor2/WadingPool", ref='dev') # Development branch
+devtools::install_github("quevedor2/scRnaCnv", ref='master') # Latest stable build
+devtools::install_github("quevedor2/scRnaCnv", ref='dev') # Development branch
 ```
 
 ### External Package Setup
