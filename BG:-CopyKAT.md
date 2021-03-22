@@ -18,4 +18,4 @@ Combines a Bayesian approach with hierarchical clustering
   * Final CN value is the posterior average of all genes spanning the adjacent chromosome breakpoints in each cell
   * Window-size of genomic bins is 5Mb (~20kb neighbouring gene distance * 25 genes per window)
 * Hierarchical clustering of single-cell CN data to identify largest distance between aneuploid and diploid cells
-* [PICTURE]
+* ![](https://user-images.githubusercontent.com/28355400/111994240-f0fe1e00-8aed-11eb-8c32-4c3541183ae1.png)
