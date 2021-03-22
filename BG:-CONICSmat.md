@@ -16,4 +16,4 @@ CONICSmat uses a genes-by-cells expression table to estimate CNVs using log2(CPM
   * FDR adjusted p-value
 * CNVCRs can favor the 2-component model over the 1-component at FDR <0.05 as putative CNVs
 * CNV i in cell j is assigned a status based upon which of the k=2 fitted modes has greater posterior probability
-* [PICTURE]
+* ![](https://user-images.githubusercontent.com/28355400/111994199-dfb51180-8aed-11eb-8700-69cf3f3bec00.png)
